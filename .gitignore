@@ -1,0 +1,4 @@
+# Project exclude paths
+/Socket-Programming_handout/.gradle/
+/Socket-Programming_handout/build/
+/Socket-Programming_handout/build/classes/java/main/
